@@ -1,12 +1,11 @@
 <h1> 👋 Hi, I’m @ramontrndd</h1>
-Desenvolvedor Full-Stack Sênior | Java · Angular · AWS · IA Aplicada
-4 anos construindo aplicações web escaláveis e APIs de alta performance. Experiência sólida com Java 11+, Spring Boot, Angular, microsserviços, mensageria (Apache Kafka, SQS/SNS) e Cloud AWS — com atuação em projetos críticos no setor financeiro e de seguros.
-No dia a dia: ciclo completo de desenvolvimento, squads ágeis com Scrum e Jira, testes automatizados (JUnit, Mockito), CI/CD e foco constante em qualidade e segurança de código.
-Diferencial atual: aprofundamento em IA Aplicada — Engenharia de Prompt, arquiteturas RAG e desenvolvimento assistido por IA com Claude (Anthropic) e Kiro (AWS), aplicando Specification-Driven Development (SDD) para entregas mais previsíveis e rastreáveis.
- Backend: Java · Spring Boot · Node.js · REST APIs · Microsserviços
-Frontend: Angular · React · Next.js · TypeScript · RxJS
-Cloud & DevOps: AWS · Docker · Kubernetes · CI/CD
-IA: RAG · Engenharia de Prompt
+Desenvolvedor Full-Stack Sênior | Java · Angular · AWS · IA Aplicada 4 anos construindo aplicações web escaláveis e APIs de alta performance. <br>Experiência sólida com Java 11+, Spring Boot, Angular, microsserviços, mensageria (Apache Kafka, SQS/SNS) e Cloud AWS  com atuação em projetos críticos no setor financeiro e de seguros. <br>No dia a dia: ciclo completo de desenvolvimento, squads ágeis com Scrum e Jira, testes automatizados (JUnit, Mockito), CI/CD e foco constante em qualidade e segurança de código.
+<br>Diferencial atual: aprofundamento em IA Aplicada — Engenharia de Prompt, arquiteturas RAG e desenvolvimento assistido por IA com Claude (Anthropic) e Kiro (AWS), aplicando Specification-Driven Development (SDD) para entregas mais previsíveis e rastreáveis.
+
+<br>Backend: Java · Spring Boot · Node.js · REST APIs · Microsserviços
+<br>Frontend: Angular · React · Next.js · TypeScript · RxJS
+<br>Cloud & DevOps: AWS · Docker · Kubernetes · CI/CD
+<br>IA: RAG · Engenharia de Prompt
 
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
